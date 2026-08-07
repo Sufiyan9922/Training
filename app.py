@@ -25,7 +25,7 @@ def home():
 
     cursor.close()
 
-    return render_template("index.html", employees=employees)
+    return render_template("user.html", employees=employees)
 
 if __name__ == "__main__":
     app.run(debug=True)
